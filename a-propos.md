@@ -31,7 +31,7 @@ Le fil commun : comprendre assez bien une chose pour pouvoir l'expliquer.
 
 ## Ce que vous trouverez ici
 
-Des récits d'expériences et des guides à refaire chez vous. Le premier raconte [le remplacement de ma Livebox 5 par un routeur UniFi]({% post_url 2026-12-30-remplacer-livebox5-udm-pro-leox %}). Si l'un d'eux vous évite une soirée au rouge, ou vous donne envie d'en passer une, le labo aura servi.
+Des récits d'expériences et des guides à refaire chez vous. Le premier raconte [le remplacement de ma Livebox 5 par un routeur UniFi]({{ site.baseurl }}{% post_url 2026-12-30-remplacer-livebox5-udm-pro-leox %}). Si l'un d'eux vous évite une soirée au rouge, ou vous donne envie d'en passer une, le labo aura servi.
 
 ## À qui s'adressent ces guides ?
 
