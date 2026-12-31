@@ -29,3 +29,7 @@ Rangez les images dans `images/` et appelez-les ainsi :
 ```
 
 Le titre et la description du blog se changent dans `_config.yml`, et la page de présentation dans `a-propos.md`.
+
+## Licence
+
+Le contenu de ce dépôt est publié sous [licence MIT](LICENSE).
