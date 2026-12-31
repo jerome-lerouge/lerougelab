@@ -79,7 +79,9 @@ Ouvrez `http://192.168.1.1`, connectez-vous, puis cherchez les informations syst
 
 ### 2.2 Acheter le module LEOX
 
-Le LXT-010S-H est fabriqué par LeoLabs, en Pologne. On le trouve chez des revendeurs polonais qui expédient en France, ou en écrivant au fabricant. Pour cette installation, il a été acheté sur `xbest.pl` en août 2026, pour 99,50 € port et taxes compris. Prix et stocks changent : comparez avant de commander.
+Le LXT-010S-H est fabriqué par LeoLabs, en Pologne. On le trouve chez des revendeurs polonais qui expédient en France, ou en écrivant au fabricant. Prix et stocks changent : comparez avant de commander.
+
+**Le revendeur choisi ici : [xbest.pl](https://xbest.pl/en/).** J'y ai acheté le module en août 2026 ([page du LXT-010S-H](https://xbest.pl/en/sfp-gpon-stick-leox-lxt-010s-h-1-25-2-5g-sm-sc-apc-20km-tx1310-rx1490-ddm-class-b.html)), pour 99,50 € port et taxes compris. Je le recommande : le service a été excellent. C'est un avis personnel, sans lien commercial avec ce revendeur.
 
 Avant de payer, vérifiez deux points :
 
@@ -613,6 +615,7 @@ echo "Option 90 : $(opt 90 | sed 's/../&:/g; s/:$//')"
 - [Guide de Stoufiler, UDM Pro SE et LEOX](https://stoufiler.github.io/isp/bypass-livebox/) et son outil [GO-BOX](https://github.com/Stoufiler/GO-BOX) : principale base de cette installation
 - [Fiche hack-gpon du LXT-010S-H](https://hack-gpon.org/ont-leox-lxt-010s-h/) : caractéristiques, commandes et avertissements
 - [Remplacement de l'ONT Orange par un LEOX, framboisier.com](https://www.framboisier.com/blog/2024/11/07/remplacement-de-lont-orange-par-un-leox/) : blocage en O3 et réglages OMCI
+- [xbest.pl](https://xbest.pl/en/), le revendeur du module LEOX : merci pour son excellent service
 - [Page du fabricant LeoLabs](https://www.leolabs.pl/ont-leox-lxt-010s-h.html)
 - [Guide de démarrage de l'UDM Pro, Ubiquiti](https://dl.ui.com/qsg/UDM-Pro/UDM-Pro_EN.html) : rôle et vitesse des ports
 - [Forum La Fibre, section « Remplacer sa Livebox »](https://lafibre.info/remplacer-livebox/)
