@@ -1,0 +1,7 @@
+title: Remplacer une Livebox 5 par un UDM Pro
+description: Guide pas à pas avec un module GPON LEOX (Internet, IPv4)
+lang: fr
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
