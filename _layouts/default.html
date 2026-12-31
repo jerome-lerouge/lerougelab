@@ -39,6 +39,7 @@
     <p>{{ site.description }}</p>
     <a href="{{ '/feed.xml' | relative_url }}">Flux RSS</a>
     <a href="https://github.com/jerome-lerouge">GitHub</a>
+    {% if site.goatcounter %}<a href="{{ '/a-propos/' | relative_url }}#mesure-daudience">Mesure d'audience</a>{% endif %}
   </div>
 </footer>
 <script>
@@ -53,5 +54,6 @@
   });
 })();
 </script>
-</body>
+{% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}</body>
 </html>

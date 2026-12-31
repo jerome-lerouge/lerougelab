@@ -1,0 +1,8 @@
+{%- assign lien = page.url | absolute_url | url_encode -%}
+{%- assign titre = page.title | url_encode | replace: "+", "%20" -%}
+<aside class="partage" aria-label="Partager cet article">
+  <p>Partager cet article</p>
+  <a href="https://x.com/intent/tweet?url={{ lien }}&amp;text={{ titre }}" target="_blank" rel="noopener" aria-label="Partager sur X (nouvel onglet)">X</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ lien }}" target="_blank" rel="noopener" aria-label="Partager sur LinkedIn (nouvel onglet)">LinkedIn</a>
+  <a href="https://www.reddit.com/submit?url={{ lien }}&amp;title={{ titre }}" target="_blank" rel="noopener" aria-label="Partager sur Reddit (nouvel onglet)">Reddit</a>
+</aside>

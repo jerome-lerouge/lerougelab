@@ -49,6 +49,12 @@ Votre installation peut réagir autrement que la mienne : adaptez les valeurs e
 
 Ouvrez un ticket sur [GitHub](https://github.com/jerome-lerouge/lerougelab/issues). Avant de publier un relevé ou une capture d'écran, masquez vos identifiants, votre adresse MAC, vos numéros de série et votre option DHCP 90.
 
+## Mesure d'audience
+
+Pour savoir si ces articles sont lus, le blog compte ses visites avec [GoatCounter](https://www.goatcounter.com/). Ce service ne dépose pas de cookie et n'enregistre pas votre adresse IP. Il note la page vue, le site d'où vous venez, le navigateur, le système, la langue, la largeur de l'écran et le pays. Le détail est dans [ses règles de confidentialité](https://www.goatcounter.com/help/privacy) (en anglais).
+
+Pour ne pas être compté, cliquez sur [désactiver ou réactiver le comptage](#toggle-goatcounter), puis rechargez la page : un message confirme le changement, valable pour ce navigateur.
+
 ## Indépendance
 
 Ce blog est personnel. Il n'est lié ni à Orange, ni à Ubiquiti, ni aux autres marques citées.

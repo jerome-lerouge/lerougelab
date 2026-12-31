@@ -1,0 +1,15 @@
+{%- comment -%} Nombre de vues GoatCounter. La ligne reste vide si le service ne répond pas, n'a pas encore compté de vue ou n'autorise pas l'affichage. {%- endcomment -%}
+<script>
+(function () {
+  var el = document.getElementById('vues');
+  if (!el || !window.fetch) return;
+  var chemin = {{ page.url | relative_url | jsonify }};
+  fetch('https://{{ site.goatcounter }}.goatcounter.com/counter/' + encodeURIComponent(chemin) + '.json')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.count || d.count === '0') return;
+      el.textContent = ' · ' + d.count + (d.count === '1' ? ' vue' : ' vues');
+    })
+    .catch(function () {});
+})();
+</script>

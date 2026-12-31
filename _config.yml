@@ -5,6 +5,9 @@ lang: fr
 timezone: Europe/Paris
 author: jerome-lerouge
 
+# Compteur de vues : code du site sur goatcounter.com (supprimez la ligne pour l'arrêter)
+goatcounter: jeromelerouge
+
 # Adresse des articles : /articles/nom-de-l-article/
 permalink: /articles/:title/
 
