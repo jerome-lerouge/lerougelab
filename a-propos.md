@@ -21,7 +21,7 @@ Votre installation peut réagir autrement que la mienne : adaptez les valeurs e
 
 ## Signaler une erreur ou poser une question
 
-Ouvrez un ticket sur [GitHub](https://github.com/jerome-lerouge/remplacement-livebox5-udmpro/issues). Avant de publier un relevé ou une capture d'écran, masquez vos identifiants, votre adresse MAC, vos numéros de série et votre option DHCP 90.
+Ouvrez un ticket sur [GitHub](https://github.com/jerome-lerouge/lerougelab/issues). Avant de publier un relevé ou une capture d'écran, masquez vos identifiants, votre adresse MAC, vos numéros de série et votre option DHCP 90.
 
 ## Indépendance
 
