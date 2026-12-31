@@ -72,6 +72,8 @@ h1,h2,h3,.brand,.chapo{font-family:"Space Grotesk",system-ui,sans-serif;font-wei
 .suite svg{display:block;width:100%;height:auto;background:var(--hero);border-radius:8px}
 .suite h2{border:0;padding:0;margin:0 0 .5em}.suite p{margin:0 0 .7em}
 .site-footer p{margin:0 0 .6em;color:var(--mut)}
+.prose .bandeau{aspect-ratio:5/2;object-fit:cover;border:0;margin:0 0 26px}
 @media (max-width:760px){.hero-in,.trio{grid-template-columns:minmax(0,1fr)}.hero-in{gap:0}.hero-in>div{padding-bottom:20px}}
 @media (max-width:560px){.bar nav{gap:6px 14px}.bar button{padding:6px 9px;font-size:14px}.suite li{grid-template-columns:minmax(0,1fr);gap:16px}.suite svg{width:150px}body{font-size:16px}h1{font-size:1.6rem}h2{font-size:1.3rem}}
+@media (max-width:560px){.prose .bandeau{aspect-ratio:16/10}}
 @media print{.site-header,.site-footer,.post-nav,.partage{display:none}}

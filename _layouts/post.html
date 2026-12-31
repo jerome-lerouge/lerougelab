@@ -2,7 +2,8 @@
 layout: default
 ---
 <article class="prose">
-<p class="meta">Publié le {% include date.html d=page.date %}{% if page.updated %}, mis à jour le {% include date.html d=page.updated %}{% endif %}<span id="vues"></span></p>
+{% if page.bandeau %}<img class="bandeau" src="{{ page.bandeau | relative_url }}" alt="{{ page.bandeau_alt | escape }}" width="1640" height="656" fetchpriority="high"{% if page.bandeau_cadrage %} style="object-position:{{ page.bandeau_cadrage }}"{% endif %}>
+{% endif %}<p class="meta">Publié le {% include date.html d=page.date %}{% if page.updated %}, mis à jour le {% include date.html d=page.updated %}{% endif %}<span id="vues"></span></p>
 <h1>{{ page.title }}</h1>
 {{ content }}
 </article>

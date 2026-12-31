@@ -3,6 +3,9 @@ title: "Remplacer une Livebox 5 par un UDM Pro avec un module GPON LEOX (Interne
 description: "Le guide complet, du matériel à l'accès Internet : achat et configuration du module GPON LEOX, réglages UniFi, bascule de la fibre et dépannage."
 date: 2026-12-30 12:00:00 +0100
 updated: 2026-12-31
+bandeau: /images/bandeaux/remplacer-livebox5.webp
+bandeau_alt: "Un UDM Pro relié par une fibre jaune à la fiole rouge de LerougeLab."
+bandeau_cadrage: "100% 50%"
 ---
 
 Ce guide décrit, du matériel jusqu'à l'accès Internet, le remplacement d'une Livebox 5 (Orange fibre, particulier) par un routeur UniFi Dream Machine Pro (UDM Pro) équipé d'un module fibre LEOX LXT-010S-H.
