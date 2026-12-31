@@ -62,7 +62,11 @@ h1,h2,h3,.brand,.chapo{font-family:"Space Grotesk",system-ui,sans-serif;font-wei
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px}
 .trio h3{margin:0 0 .4em;font-size:1.25rem}.trio p{margin:0}
 .chapo{font-size:1.5rem;line-height:1.3;color:var(--link);margin:0 0 1.2em}
+.suite{list-style:none;margin:36px 0 0;padding:0}
+.suite li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start;margin-bottom:44px}
+.suite svg{display:block;width:100%;height:auto;background:var(--hero);border-radius:8px}
+.suite h2{border:0;padding:0;margin:0 0 .5em}.suite p{margin:0 0 .7em}
 .site-footer p{margin:0 0 .6em;color:var(--mut)}
 @media (max-width:760px){.hero-in,.trio{grid-template-columns:minmax(0,1fr)}.hero-in{gap:0}.hero-in>div{padding-bottom:20px}}
-@media (max-width:560px){body{font-size:16px}h1{font-size:1.6rem}h2{font-size:1.3rem}}
+@media (max-width:560px){.bar nav{gap:6px 14px}.bar button{padding:6px 9px;font-size:14px}.suite li{grid-template-columns:minmax(0,1fr);gap:16px}.suite svg{width:150px}body{font-size:16px}h1{font-size:1.6rem}h2{font-size:1.3rem}}
 @media print{.site-header,.site-footer,.post-nav{display:none}}

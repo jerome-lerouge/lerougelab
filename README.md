@@ -30,6 +30,8 @@ Rangez les images dans `images/` et appelez-les ainsi :
 
 Le titre et la description du blog se changent dans `_config.yml`, et la page de présentation dans `a-propos.md`.
 
+Les articles annoncés sont dans `a-venir.html`. Quand l'un d'eux est publié, retirez-le de cette page.
+
 ## Licence
 
 Le contenu de ce dépôt est publié sous [licence MIT](LICENSE).

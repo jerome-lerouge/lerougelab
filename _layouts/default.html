@@ -25,6 +25,7 @@
     <a class="brand" href="{{ '/' | relative_url }}">{% include logo.html %}{{ site.title }}</a>
     <nav aria-label="Navigation principale">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.layout == 'post' %} class="on"{% endif %}{% if page.url == '/' %} aria-current="page"{% endif %}>Articles</a>
+      <a href="{{ '/a-venir/' | relative_url }}"{% if page.url == '/a-venir/' %} class="on" aria-current="page"{% endif %}>À venir</a>
       <a href="{{ '/a-propos/' | relative_url }}"{% if page.url == '/a-propos/' %} class="on" aria-current="page"{% endif %}>À propos</a>
       <button id="theme" type="button" hidden></button>
     </nav>
