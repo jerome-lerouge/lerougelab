@@ -12,6 +12,8 @@
   document.documentElement.dataset.theme = t;
 })();
 </script>
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+<link rel="preload" href="{{ '/assets/space-grotesk-latin-700-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 {% seo %}
 {% feed_meta %}
@@ -19,8 +21,8 @@
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
-  <div class="wrap bar">
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <div class="wide bar">
+    <a class="brand" href="{{ '/' | relative_url }}">{% include logo.html %}{{ site.title }}</a>
     <nav aria-label="Navigation principale">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.layout == 'post' %} class="on"{% endif %}{% if page.url == '/' %} aria-current="page"{% endif %}>Articles</a>
       <a href="{{ '/a-propos/' | relative_url }}"{% if page.url == '/a-propos/' %} class="on" aria-current="page"{% endif %}>À propos</a>
@@ -28,11 +30,12 @@
     </nav>
   </div>
 </header>
-<main id="contenu" class="wrap">
+<main id="contenu"{% unless page.full %} class="wrap"{% endunless %}>
 {{ content }}
 </main>
 <footer class="site-footer">
-  <div class="wrap">
+  <div class="wide">
+    <p>{{ site.description }}</p>
     <a href="{{ '/feed.xml' | relative_url }}">Flux RSS</a>
     <a href="https://github.com/jerome-lerouge">GitHub</a>
   </div>

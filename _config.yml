@@ -1,6 +1,6 @@
 # Titre et description affichés sur tout le site
-title: Fibre et réseau maison
-description: Guides pratiques sur la fibre, UniFi et le réseau à la maison, testés sur une vraie installation.
+title: LerougeLab
+description: "Le labo de Jérôme Lerouge : réseau, langage fonctionnel, NixOS et IA. J'essaie, je comprends, je partage."
 lang: fr
 timezone: Europe/Paris
 author: jerome-lerouge
@@ -16,6 +16,8 @@ plugins:
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+  - scope: { path: "" }
+    values: { image: /assets/partage.png }
 
 exclude:
   - README.md

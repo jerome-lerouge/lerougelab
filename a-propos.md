@@ -1,11 +1,37 @@
 ---
 layout: page
-title: À propos de ce blog
-description: Ce que vous trouverez sur ce blog, et comment les guides sont écrits.
+title: L'histoire de LerougeLab
+description: Lerouge, c'est mon nom. Lab, c'est ma façon d'apprendre. L'histoire du blog, ses sujets et la façon dont les guides sont écrits.
 permalink: /a-propos/
 ---
 
-Ce blog rassemble mes guides sur la fibre et le réseau à la maison. Le premier explique comment j'ai remplacé ma Livebox 5 par un routeur UniFi Dream Machine Pro.
+<p class="chapo">Lerouge, c'est mon nom. Lab, c'est ma façon d'apprendre.</p>
+
+Je m'appelle Jérôme et je suis passionné d'informatique. Du genre à vouloir savoir ce qu'il y a dans la boîte, surtout quand la boîte fonctionne très bien sans moi.
+
+La box de mon opérateur, par exemple. Elle marchait. Mais derrière elle, il y avait une fibre, un protocole et des réglages que je ne voyais pas. Alors je l'ai remplacée par mon propre routeur. Le module fibre a d'abord refusé de se connecter. J'ai cherché, relu, essayé encore, jusqu'au message que j'attendais : ça marche !
+
+C'est ce moment-là que je veux partager ici, avec tout ce qui le précède.
+
+## Pourquoi le rouge ?
+
+Parce qu'en informatique, tout commence au rouge. Le voyant qui clignote, le test qui échoue, la ligne d'erreur dans le terminal. On peut y voir un échec. J'y vois le début de l'expérience : quelque chose ne se passe pas comme prévu, donc il y a quelque chose à apprendre.
+
+Un labo sert à cela. On y pose une question, on essaie, on note ce qui se passe. Et quand le résultat tient, on le publie pour que d'autres puissent le refaire.
+
+## Trois curiosités, un même fil
+
+**Le langage fonctionnel** m'a donné le goût des choses prévisibles : les mêmes entrées, le même résultat. On assemble de petites pièces simples, et l'on peut raisonner sur l'ensemble.
+
+**NixOS** applique cette idée à tout l'ordinateur. Le système n'est plus une suite de manipulations oubliées, mais un texte que l'on peut lire, modifier, reconstruire et partager.
+
+**L'IA** m'aide à développer toutes mes idées, y compris celles qui seraient restées au fond d'un carnet. Elle propose, j'essaie, je vérifie. Le labo tourne plus vite, et la curiosité reste aux commandes.
+
+Le fil commun : comprendre assez bien une chose pour pouvoir l'expliquer.
+
+## Ce que vous trouverez ici
+
+Des récits d'expériences et des guides à refaire chez vous. Le premier raconte [le remplacement de ma Livebox 5 par un routeur UniFi]({% post_url 2026-12-30-remplacer-livebox5-udm-pro-leox %}). Si l'un d'eux vous évite une soirée au rouge, ou vous donne envie d'en passer une, le labo aura servi.
 
 ## À qui s'adressent ces guides ?
 
