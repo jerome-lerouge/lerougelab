@@ -1,10 +1,10 @@
 # LerougeLab
 
-Sources du blog publié sur **https://jerome-lerouge.github.io/remplacement-livebox5-udmpro/**.
+Sources du blog publié sur **https://jerome-lerouge.github.io/lerougelab/**.
 
 ## Articles
 
-- [Remplacer une Livebox 5 par un UDM Pro avec un module GPON LEOX](https://jerome-lerouge.github.io/remplacement-livebox5-udmpro/articles/remplacer-livebox5-udm-pro-leox/)
+- [Remplacer une Livebox 5 par un UDM Pro avec un module GPON LEOX](https://jerome-lerouge.github.io/lerougelab/articles/remplacer-livebox5-udm-pro-leox/)
 
 ## Ajouter un article
 
