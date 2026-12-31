@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% seo %}
+{% feed_meta %}
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Navigation principale">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.layout == 'post' %} class="on"{% endif %}{% if page.url == '/' %} aria-current="page"{% endif %}>Articles</a>
+      <a href="{{ '/a-propos/' | relative_url }}"{% if page.url == '/a-propos/' %} class="on" aria-current="page"{% endif %}>À propos</a>
+      <button id="theme" type="button" hidden></button>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="wrap">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a href="{{ '/feed.xml' | relative_url }}">Flux RSS</a>
+    <a href="https://github.com/jerome-lerouge">GitHub</a>
+  </div>
+</footer>
+<script>
+(function () {
+  var root = document.documentElement, b = document.getElementById('theme');
+  function label() { b.textContent = root.dataset.theme === 'dark' ? 'Thème clair' : 'Thème sombre'; }
+  b.hidden = false; label();
+  b.addEventListener('click', function () {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    label();
+  });
+})();
+</script>
+</body>
+</html>

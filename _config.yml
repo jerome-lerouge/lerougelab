@@ -1,7 +1,21 @@
-title: Remplacer une Livebox 5 par un UDM Pro
-description: Guide pas à pas avec un module GPON LEOX (Internet, IPv4)
+# Titre et description affichés sur tout le site
+title: Fibre et réseau maison
+description: Guides pratiques sur la fibre, UniFi et le réseau à la maison, testés sur une vraie installation.
 lang: fr
-theme: jekyll-theme-primer
+timezone: Europe/Paris
+author: jerome-lerouge
+
+# Adresse des articles : /articles/nom-de-l-article/
+permalink: /articles/:title/
+
 plugins:
-  - jekyll-readme-index
-  - jekyll-relative-links
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
